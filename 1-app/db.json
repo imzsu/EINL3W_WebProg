@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "id": "BZTxlrzZcOQ",
+      "name": "M4 Competition M xDrive",
+      "type": "AO EN-052",
+      "brand": "BMW",
+      "serialNumber": null,
+      "date": "2025-07-31T22:00:00.000Z"
+    },
+    {
+      "id": "i_HGeme-fHw",
+      "name": "AMG A 45 S",
+      "type": "AE HT-055",
+      "brand": "Mercedes",
+      "serialNumber": null,
+      "date": "2023-10-31T23:00:00.000Z"
+    },
+    {
+      "id": "i2wh3327-Ys",
+      "name": "RS3 Sportback ",
+      "type": "RSY-645",
+      "brand": "Audi",
+      "serialNumber": null,
+      "date": "2019-11-30T23:00:00.000Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

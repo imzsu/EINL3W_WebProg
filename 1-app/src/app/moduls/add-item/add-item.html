@@ -1,0 +1,50 @@
+<div mat-dialog-title>
+  <h2>Autó hozzáadása</h2>
+</div>
+<div mat-dialog-content class="content" [formGroup]="formGroup">
+  <div class="row">
+    <mat-form-field appearance="outline">
+      <mat-label>Autó modell</mat-label>
+      <input
+        matInput
+        type="text"
+        formControlName="name"
+      />
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>Üzemanyag típusa</mat-label>
+      <input matInput type="text" placeholder="Pl. Benzin" formControlName="type" />
+    </mat-form-field>
+  </div>
+
+  <div class="row">
+    <mat-form-field appearance="outline">
+      <mat-label>Márka</mat-label>
+      <mat-select formControlName="brand">
+        @for (brand of brands; track brand) {
+          <mat-option [value]="brand.value">
+            {{ brand.viewValue }}
+          </mat-option>
+        }
+      </mat-select>
+    </mat-form-field>
+  </div>
+
+  <div class="row">
+    <mat-form-field appearance="outline">
+      <mat-label>Rendszám</mat-label>
+      <input matInput type="text" placeholder="Pl. ABC-123 " formControlName="type" />
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>Forgalomba helyezve</mat-label>
+      <input matInput [matDatepicker]="picker" placeholder="12/30/2000" formControlName="date" />
+      <mat-hint>MM/DD/YYYY</mat-hint>
+      <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+      <mat-datepicker #picker></mat-datepicker>
+    </mat-form-field>
+  </div>
+</div>
+<div mat-dialog-actions>
+  <button mat-raised-button (click)="onClose()">Vissza</button>
+  <button mat-raised-button matButton="filled" (click)="onSave()">Mentés</button>
+</div>
